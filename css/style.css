@@ -1,0 +1,691 @@
+@charset "UTF-8";
+/* CSS Document */
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+section {
+    margin: 0;
+    padding: 0;
+}
+
+.lp_wrap {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+    background-color: #fff;
+}
+
+.lp_company_wrap {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+    background-color: #fff;
+    padding: 15px;
+}
+
+.lp_wrap img {
+    max-width: 100%;
+    width: 100%;
+	height: auto;
+    margin: 0;
+    display: block;
+}
+
+
+.lp_wrap video {
+    max-width: 100%;
+    width: 100%;
+	height: auto;
+    margin: 0;
+    display: block;
+}
+
+.lp_wrap .box {
+    position: relative;
+}
+
+/* 各セクション設定 */
+
+.fv {
+    background: url(../img/FV_SV.png) no-repeat top center / 100%;
+    top: 0;
+}
+
+.cnt1 {
+    background: url(../img/cnt1.png) no-repeat top center / 100%;
+    top: 0;
+}
+
+.cnt2 {
+    position: relative;
+    background: url("../img/cnt2.png") no-repeat top center / 100%;
+    top: 0;
+}
+
+
+.cnt3 {
+    position: relative;
+    background: url(../img/cnt3.png) no-repeat top center / 100%;
+    top: 0;
+}
+
+.cnt3::before {
+    content: "";
+    background: url("../img/section2.png") no-repeat top center / 100%;
+    position: absolute;
+    width: 100%;
+    aspect-ratio: 750 / 161;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: block;
+    z-index: 1;
+}
+
+.cnt4 {
+    position: relative;
+    background: url("../img/cnt4.png") no-repeat top center / 100%;
+    top: 0;
+}
+
+.cnt4::before {
+    content: "";
+    background: url("../img/section3.png") no-repeat top center / 100%;
+    position: absolute;
+    width: 100%;
+    aspect-ratio: 750 / 166;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: block;
+    z-index: 1;
+}
+
+.cnt5 {
+    position: relative;
+    background: url("../img/cnt5.png") no-repeat top center / 100%;
+    top: 0;
+}
+
+.cnt6 {
+    position: relative;
+    background: url("../img/cnt6.png") no-repeat top center / 100%;
+    top: 0;
+}
+
+.cnt6::before {
+    content: "";
+    background: url(../img/section4.png) no-repeat top center / 100%;
+    position: absolute;
+    width: 100%;
+    aspect-ratio: 750 / 180;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: block;
+    z-index: 1;
+}
+
+
+.cnt6b {
+    position: relative;
+    background: url("../img/cnt6b.png") no-repeat top center / 100%;
+    top: 0;
+}
+
+.synergy::before {
+    content: "";
+    background: url(../img/cnt6_synergy.png) no-repeat top center / 100%;
+    position: absolute;
+    width: 100%;
+    aspect-ratio: 750 / 750;
+    left: 0;
+    transform: translate(0, 0);
+    display: block;
+    z-index: 1;
+}
+
+
+
+.voice {
+    position: relative;
+    background: url("../img/voice.png") no-repeat top center / 100%;
+    top: 0;
+}
+
+.cnt7cta {
+    position: relative;
+    background: url("../img/cnt7cta.png") no-repeat top center / 100%;
+    top: 0;
+}
+
+.footer {
+    position: relative;
+    text-align: center;
+    font-size: 15px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    outline: none;
+}
+
+/* フェードインアニメ */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-in.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 右から */
+.fade-rightin {
+    opacity: 0;
+    transform: translateX(30px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-rightin.is-visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* 左から */
+.fade-leftin {
+    opacity: 0;
+    transform: translateX(-30px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-leftin.is-visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* 上から */
+.fade-downin {
+    opacity: 0;
+    transform: translateY(-30px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-downin.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 左からワイプ */
+.wipe-leftin {
+    display: block;
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+    -webkit-clip-path: inset(0 100% 0 0);
+    transition:
+        clip-path 1.5s ease,
+        -webkit-clip-path 1.5s ease,
+        opacity 1.5s ease;
+    will-change: clip-path, opacity;
+}
+
+.wipe-leftin.is-visible {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+    -webkit-clip-path: inset(0 0 0 0);
+}
+
+
+/* 左からワイプ遅め */
+.wipe-leftin-low {
+    display: block;
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+    -webkit-clip-path: inset(0 100% 0 0);
+    transition:
+        clip-path 1.5s ease,
+        -webkit-clip-path 1.5s ease,
+        opacity 1.5s ease;
+    will-change: clip-path, opacity;
+}
+
+.wipe-leftin-low.is-visible {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+    -webkit-clip-path: inset(0 0 0 0);
+	transition-delay: 0.5s;
+}
+
+/* 回転アニメーション */
+.rotate-box {
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+    animation: rotateAnimation 15s linear infinite;
+}
+
+@keyframes rotateAnimation {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* 円形ワイプ */
+@property --angle {
+    syntax: '<angle>';
+    initial-value: 0deg;
+    inherits: false;
+}
+
+.wipe-in {
+    opacity: 1;
+    mask-image: conic-gradient(#000 var(--angle), transparent var(--angle));
+    -webkit-mask-image: conic-gradient(#000 var(--angle), transparent var(--angle));
+    transition: opacity 0.3s;
+}
+
+.wipe-in.is-visible {
+    animation: wipeIn 1.5s linear forwards;
+}
+
+@keyframes wipeIn {
+    from {
+        --angle: 0deg;
+    }
+    to {
+        --angle: 360deg;
+    }
+}
+
+
+/*ブラー表示*/
+.blur{
+  display: block;
+  opacity: 0;
+}
+
+.blur.is-visible {
+	opacity: 1;
+    animation: blur 1.0s forwards;
+}
+
+@keyframes blur{
+  from {
+    filter: blur(50px);
+  }
+
+  to {
+    filter: blur(0);
+  }
+}
+
+
+
+
+/*ぴょこん*/
+.pop-in {
+  display: block;
+  opacity: 0;
+}
+
+.pop-in.is-visible {
+	opacity: 1;
+    animation: popIn 0.5s cubic-bezier(0.25, 1.5, 0.5, 1) forwards;
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.1); 
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+/*くるり*/
+.kururi {
+  display: block;
+  opacity: 0;
+}
+
+.kururi.is-visible {
+	opacity: 1;
+	animation: kurukuru 1.4s ease-out;
+}
+
+
+@keyframes kurukuru {
+  0%{
+    transform: rotateY(0) translateY(40px);
+    opacity: 0;
+  }
+  100%{
+    transform: rotateY(360deg) translateY(0);
+    opacity: 1;
+  }
+}
+
+
+/* ボタンアニメーション */
+.btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    cursor: pointer;
+    animation: buruburu 1s linear infinite;
+    scale: 1;
+}
+
+@keyframes buruburu {
+    0% { transform: translateX(0); }
+    7% { transform: translateX(-10px); }
+    14% { transform: translateX(10px); }
+    20% { transform: translateX(-10px); }
+    32% { transform: translateX(10px); }
+    40% { transform: translateX(0px); }
+}
+
+.btn_2 {
+    display: block;
+    width: 100%;
+    text-align: center;
+    cursor: pointer;
+    animation: fuwafuwa 1.5s linear infinite;
+    scale: 1;
+}
+
+@keyframes fuwafuwa {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(10px); }
+    100% { transform: translateY(0px); }
+}
+
+/* スライダー設定 */
+.slider-outer {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+    background: url("../img/voice_03.png") no-repeat center center;
+    background-size: cover;
+}
+
+.slider-container {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+.slides {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease;
+}
+
+.slide-item {
+    min-width: 100%;
+    height: 100%;
+}
+
+.slide-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.prev,
+.next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(224, 133, 146, 0.6);
+    color: #fff;
+    padding: 5px 5px;
+    cursor: pointer;
+    font-size: 20px;
+    z-index: 10;
+}
+
+.prev { left: 0; }
+.next { right: 0; }
+
+.dots {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+    z-index: 10;
+}
+
+.dots label {
+    width: 12px;
+    height: 12px;
+    background: rgba(110, 21, 45, 0.3);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* --- case1 6枚スライダー --- */
+#s1:checked ~ .slides { transform: translateX(0%); }
+#s2:checked ~ .slides { transform: translateX(-100%); }
+#s3:checked ~ .slides { transform: translateX(-200%); }
+#s4:checked ~ .slides { transform: translateX(-300%); }
+#s5:checked ~ .slides { transform: translateX(-400%); }
+#s6:checked ~ .slides { transform: translateX(-500%); }
+
+.arrow-set {
+    display: none;
+}
+
+#s1:checked ~ .arrows #arrows1,
+#s2:checked ~ .arrows #arrows2,
+#s3:checked ~ .arrows #arrows3,
+#s4:checked ~ .arrows #arrows4,
+#s5:checked ~ .arrows #arrows5,
+#s6:checked ~ .arrows #arrows6 {
+    display: block;
+}
+
+#s1:checked ~ .dots label:nth-child(1),
+#s2:checked ~ .dots label:nth-child(2),
+#s3:checked ~ .dots label:nth-child(3),
+#s4:checked ~ .dots label:nth-child(4),
+#s5:checked ~ .dots label:nth-child(5),
+#s6:checked ~ .dots label:nth-child(6) {
+    background: #6e152d;
+    transform: scale(1.2);
+}
+
+/* --- case2 5枚スライダー --- */
+#s2-1:checked ~ .slides-5 { transform: translateX(0%); }
+#s2-2:checked ~ .slides-5 { transform: translateX(-100%); }
+#s2-3:checked ~ .slides-5 { transform: translateX(-200%); }
+#s2-4:checked ~ .slides-5 { transform: translateX(-300%); }
+#s2-5:checked ~ .slides-5 { transform: translateX(-400%); }
+
+#s2-1:checked ~ .arrows #arrows2-1,
+#s2-2:checked ~ .arrows #arrows2-2,
+#s2-3:checked ~ .arrows #arrows2-3,
+#s2-4:checked ~ .arrows #arrows2-4,
+#s2-5:checked ~ .arrows #arrows2-5 {
+    display: block;
+}
+
+#s2-1:checked ~ .dots label:nth-child(1),
+#s2-2:checked ~ .dots label:nth-child(2),
+#s2-3:checked ~ .dots label:nth-child(3),
+#s2-4:checked ~ .dots label:nth-child(4),
+#s2-5:checked ~ .dots label:nth-child(5) {
+    background: #6e152d;
+    transform: scale(1.2);
+}
+
+/* --- case3 6枚スライダー --- */
+#s3-1:checked ~ .slides { transform: translateX(0%); }
+#s3-2:checked ~ .slides { transform: translateX(-100%); }
+#s3-3:checked ~ .slides { transform: translateX(-200%); }
+#s3-4:checked ~ .slides { transform: translateX(-300%); }
+#s3-5:checked ~ .slides { transform: translateX(-400%); }
+#s3-6:checked ~ .slides { transform: translateX(-500%); }
+
+#s3-1:checked ~ .arrows #arrows3-1,
+#s3-2:checked ~ .arrows #arrows3-2,
+#s3-3:checked ~ .arrows #arrows3-3,
+#s3-4:checked ~ .arrows #arrows3-4,
+#s3-5:checked ~ .arrows #arrows3-5,
+#s3-6:checked ~ .arrows #arrows3-6 {
+    display: block;
+}
+
+#s3-1:checked ~ .dots label:nth-child(1),
+#s3-2:checked ~ .dots label:nth-child(2),
+#s3-3:checked ~ .dots label:nth-child(3),
+#s3-4:checked ~ .dots label:nth-child(4),
+#s3-5:checked ~ .dots label:nth-child(5),
+#s3-6:checked ~ .dots label:nth-child(6) {
+    background: #6e152d;
+    transform: scale(1.2);
+}
+
+
+
+/*フローティングバナー*/
+.floating-banner {
+    position: fixed;
+    right: 20px; 
+    bottom: 20px; 
+    z-index: 9999; 
+    width: 150px; 
+    transition: transform 0.3s ease; 
+}
+
+/* マウスを乗せた時に少し浮かび上がらせる演出 */
+.floating-banner:hover {
+    transform: translateY(-5px); 
+}
+
+@media (max-width: 750px) {
+    .floating-banner {
+        width: 130px;
+        right: 10px;
+        bottom: 10px;
+    }
+}
+
+
+
+/* スライダー設定2 */
+.slider-outer-cnt1 {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.slider-container-cnt1 {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.slides-cnt1 {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease;
+}
+
+.slide-item-cnt1 {
+    min-width: 100%;
+    height: 100%;
+}
+
+.slide-item-cnt1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.prev-cnt1,
+.next-cnt1 {
+    position: absolute;
+    top: 65%;
+    transform: translateY(-50%);
+    color: #6e152d;
+    padding: 15px 12px;
+    cursor: pointer;
+    font-size: 18px;
+	letter-spacing: 0.05em; 
+    z-index: 10;
+}
+
+.prev-cnt1 { left: 0; }
+.next-cnt1 { right: 0; }
+
+.line {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+    z-index: 10;
+}
+
+.line label {
+    width: 30px;
+    height: 2px;
+    background: rgba(110, 21, 45, 0.3);
+    cursor: pointer;
+}
+
+#sl1:checked ~ .slides-cnt1 { transform: translateX(0%); }
+#sl2:checked ~ .slides-cnt1 { transform: translateX(-100%); }
+#sl3:checked ~ .slides-cnt1 { transform: translateX(-200%); }
+
+.arrow-set-cnt1 {
+    display: none;
+}
+
+#sl1:checked ~ .arrows-cnt1 #arrows1,
+#sl2:checked ~ .arrows-cnt1 #arrows2,
+#sl3:checked ~ .arrows-cnt1 #arrows3
+ {
+    display: block;
+}
+
+#sl1:checked ~ .line label:nth-child(1),
+#sl2:checked ~ .line label:nth-child(2),
+#sl3:checked ~ .line label:nth-child(3)
+ {
+    background: #6e152d;
+    transform: scale(1.2);
+}
